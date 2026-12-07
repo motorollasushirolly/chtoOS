@@ -63,59 +63,13 @@ namespace chtoOS
         private void ClickerGame()
         {
             Console.WriteLine("====CLICKER====");
-            Console.WriteLine("Press ENTER 50 times to complete the game");
-            Console.ReadLine();
-            Console.ReadLine();
-            Console.ReadLine();
-            Console.ReadLine();
-            Console.ReadLine();
-            Console.ReadLine();
-            Console.ReadLine();
-            Console.ReadLine();
-            Console.ReadLine();
-            Console.ReadLine();
-            Console.ReadLine();
-            Console.ReadLine();
-            Console.ReadLine();
-            Console.ReadLine();
-            Console.ReadLine();
-            Console.ReadLine();
-            Console.ReadLine();
-            Console.ReadLine();
-            Console.ReadLine();
-            Console.ReadLine();
-            Console.ReadLine();
-            Console.ReadLine();
-            Console.ReadLine();
-            Console.ReadLine();
-            Console.ReadLine();
-            Console.ReadLine();
-            Console.ReadLine();
-            Console.ReadLine();
-            Console.ReadLine();
-            Console.ReadLine();
-            Console.ReadLine();
-            Console.ReadLine();
-            Console.ReadLine();
-            Console.ReadLine();
-            Console.ReadLine();
-            Console.ReadLine();
-            Console.ReadLine();
-            Console.ReadLine();
-            Console.ReadLine();
-            Console.ReadLine();
-            Console.ReadLine();
-            Console.ReadLine();
-            Console.ReadLine();
-            Console.ReadLine();
-            Console.ReadLine();
-            Console.ReadLine();
-            Console.ReadLine();
-            Console.ReadLine();
-            Console.ReadLine();
-            Console.ReadLine();
-            Console.WriteLine("Congratulations! Now you can exit just pressing ENTER!");
-            Console.ReadLine();
+            for (int i = 0; i < 50; i++)
+            {
+                Console.ReadKey(intercept: true);
+            }
+            Console.WriteLine("Congratulations! Now you can exit!");
+            Console.ReadKey();
+            Console.Clear();
         }
 
         protected override void Run()
@@ -136,14 +90,19 @@ namespace chtoOS
                     Console.WriteLine("info - Shows information about system");
                     Console.WriteLine("clear - Clears the screen");
                     Console.WriteLine("printtxt - Types text");
+                    Console.WriteLine("=========BACKGROUNDS / TEXTS COLOR=========");
                     Console.WriteLine("blackbg - Makes black background of screen");
                     Console.WriteLine("graybg - Makes gray background of screen");
                     Console.WriteLine("whitebg - Makes gray background of screen");
                     Console.WriteLine("blacktxt - Makes black text");
                     Console.WriteLine("whitetxt - Makes white text");
                     Console.WriteLine("greentxt - Makes green text");
+                    Console.WriteLine("===========================================");
+                    Console.ReadLine();
+                    Console.WriteLine("==============SYSTEM / FILE MANAGING==============");
                     Console.WriteLine("adminaccess - Gives admin access");
                     Console.WriteLine("rmvadminaccess - Removes admin access");
+                    Console.WriteLine("==================================================");
                     Console.WriteLine("======================THEMES=====================");
                     Console.WriteLine("normaltheme - Makes normal theme (gray and green)");
                     Console.WriteLine("blacknwhite1 - Makes black and white theme");
@@ -153,6 +112,7 @@ namespace chtoOS
                     Console.WriteLine("clicker - Starts a clicker game");
                     Console.WriteLine("numberguess - Starts a Guess the Number game");
                     Console.WriteLine("==============================================");
+                    Console.ReadLine();
                     Console.WriteLine("======================OTHER===================");
                     Console.WriteLine("setup - Setups graphical appeareance of chtoOS");
                     Console.WriteLine("==============================================");
@@ -196,6 +156,11 @@ namespace chtoOS
                 case "blacknwhite2":
                     Console.BackgroundColor = ConsoleColor.White;
                     Console.ForegroundColor = ConsoleColor.Black;
+                    break;
+                case "stopsystem":
+                    Console.WriteLine("The system is stopped");
+                    Console.WriteLine("Restart your PC");
+                    Stop();
                     break;
                 case "adminaccess":
                     Console.WriteLine("Admin access granted");
