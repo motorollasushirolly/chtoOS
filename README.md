@@ -4,7 +4,7 @@ THE SYSTEM IS IN DEVELOP!
 --------------------------------------
 OS is maked on Cosmos Kernel (aka Cosmos OS)
 --------------------------------------
-OPEN SOURCE!
+OPEN SOURCE OS!
 --------------------------------------
 Setup on VM
 --------------------------------------
