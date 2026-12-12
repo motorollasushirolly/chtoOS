@@ -21,6 +21,15 @@ namespace chtoOS
             Console.WriteLine("--------------");
         }
 
+  private void MathGame()
+  {
+      Console.WriteLine("=====MATH GAME=====");
+      Console.WriteLine("1) 2 + 2 = ");
+      Console.ReadLine();
+      Console.WriteLine("2) 3 x 7 = ");
+      Console.ReadLine();
+      Console.WriteLine("3) 100 / 5 + 15  - 3 = ");
+  }
         private void Notepad()
         {
             Console.WriteLine("=========================================");
@@ -111,6 +120,7 @@ namespace chtoOS
                     Console.WriteLine("=====================GAMES====================");
                     Console.WriteLine("clicker - Starts a clicker game");
                     Console.WriteLine("numberguess - Starts a Guess the Number game");
+                    Console.WriteLine("math game - Starts a Math Game");
                     Console.WriteLine("==============================================");
                     Console.ReadLine();
                     Console.WriteLine("======================OTHER===================");
@@ -176,6 +186,9 @@ namespace chtoOS
                     break;
                 case "numberguess":
                     GuessTheNumberGame();
+                    break;
+                case "mathgame":
+                    MathGame();
                     break;
                 case "clear":
                     Console.Clear();
